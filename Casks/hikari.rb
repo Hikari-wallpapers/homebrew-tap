@@ -1,6 +1,6 @@
 cask "hikari" do
-  version "2.0.0"
-  sha256 "9c75cce750525824636854f882eff2e786a77e17e84798a34bc1ea788340454d"
+  version "3.0.0"
+  sha256 "fea4860a1c853373b2e3807c916c79b5a72e8132c643a2133978198e6803d951"
 
   url "https://github.com/Hikari-wallpapers/hikari-macos/releases/download/v#{version}/Hikari-#{version}.dmg"
   name "Hikari"
